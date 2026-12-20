@@ -41,7 +41,7 @@ app.add_middleware(
 
 
 profile = {
-    "heroTitle": "关于我（来自后端）",  # → 临时加的标记，验证完删掉
+    "heroTitle": "关于我",  # → 临时加的标记，验证完删掉
     "heroSubtitle": "项目，创意，灵感，心得，我的作品",
     "featuredWork": {
         "kicker": "作品",
